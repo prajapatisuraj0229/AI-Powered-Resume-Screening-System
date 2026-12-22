@@ -1,0 +1,20 @@
+Job Title: Data Analyst & BI Specialist
+
+Summary
+We are hiring a Data Analyst to transform business and operational datasets into clear executive dashboards and statistical insights.
+
+Required Skills & Qualifications
+- Strong proficiency in SQL, Python, Pandas, and NumPy.
+- Experience with Data Visualization (Tableau, Power BI, Plotly, or Matplotlib).
+- Solid grounding in Statistics, A/B testing, and hypothesis testing.
+- Experience building ETL pipelines and working with PostgreSQL or Snowflake.
+- 2+ years of analytics experience.
+
+Preferred Skills
+- Familiarity with dbt, BigQuery, or Apache Airflow.
+- Experience with Scikit-Learn for exploratory predictive modeling.
+
+Responsibilities
+- Analyze product and operational metrics to surface actionable trends.
+- Maintain clean, documented SQL models and automated BI dashboards.
+- Communicate findings clearly to cross-functional stakeholders.

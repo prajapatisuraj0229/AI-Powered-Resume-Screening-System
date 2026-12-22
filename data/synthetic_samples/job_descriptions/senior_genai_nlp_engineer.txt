@@ -1,0 +1,22 @@
+Job Title: Senior Generative AI & NLP Engineer
+
+Summary
+We are looking for an experienced Senior Generative AI & NLP Engineer to design, evaluate, and deploy semantic search, Retrieval-Augmented Generation (RAG), and document understanding systems.
+
+Required Skills & Qualifications
+- Strong proficiency in Python, SQL, and REST API development with FastAPI.
+- Hands-on experience with Natural Language Processing (NLP), Machine Learning, and PyTorch.
+- Proven experience building Generative AI and RAG pipelines using LangChain, LangGraph, and Hugging Face / Sentence Transformers.
+- Practical experience with vector databases such as FAISS or ChromaDB and TF-IDF baselines.
+- Experience with Docker, Git, CI/CD, and automated testing (pytest).
+- 4+ years of relevant software or ML engineering experience.
+
+Preferred Skills
+- Experience with Kubernetes, AWS, or GCP.
+- Familiarity with MLflow, Streamlit, and Pydantic.
+- Knowledge of prompt injection defense, data privacy, and PII redaction.
+
+Responsibilities
+- Build and benchmark semantic matching, embedding, and RAG evaluation pipelines.
+- Design secure, observable FastAPI microservices with structured validation.
+- Partner with product and compliance teams to ensure responsible AI and human-in-the-loop review.

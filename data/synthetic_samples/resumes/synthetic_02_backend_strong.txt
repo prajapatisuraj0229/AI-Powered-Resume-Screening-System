@@ -1,0 +1,30 @@
+[SYNTHETIC DEMO RESUME - FICTIONAL DATA ONLY]
+Candidate Demo Two
+Email: demo.candidate.b@example.com
+Location: Sample Town, Example Country
+
+Summary
+Backend Python Engineer with 4 years of experience architecting secure FastAPI and Django REST APIs backed by PostgreSQL, Redis, and Docker.
+
+Technical Skills
+Python, SQL, FastAPI, Django, Pydantic, REST API, Microservices, PostgreSQL, MySQL, Redis, Docker, Kubernetes, AWS, Git, CI/CD, Automated Testing, OAuth2, OWASP, Apache Kafka, Linux
+
+Experience
+Backend Software Engineer | Demo Cloud Systems | 2022 - Present
+- Built high-throughput FastAPI microservices with Pydantic validation, OAuth2 JWT authentication, and OWASP security hardening.
+- Optimized PostgreSQL indexing and Redis caching strategies, reducing median API latency by 42%.
+- Containerized services with Docker and automated deployments via GitHub Actions CI/CD to AWS EKS (Kubernetes).
+- Authored 180+ pytest unit and integration tests covering API validation and edge cases.
+
+Python Developer | Fictional Web Services | 2021 - 2022
+- Developed Django REST APIs and event-driven consumers with Apache Kafka on Linux servers.
+- Maintained SQL migrations and structured JSON logging for observability.
+
+Projects
+- Secure File Ingestion API: FastAPI service validating file extensions, MIME signatures, size limits, and automatic temp file cleanup.
+
+Education
+B.Tech in Software Engineering | Sample Institute of Technology | 2021
+
+Certifications
+Certified Kubernetes Application Developer (Synthetic Demo Entry)

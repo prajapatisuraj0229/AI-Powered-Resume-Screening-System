@@ -1,0 +1,20 @@
+[SYNTHETIC DEMO RESUME - FICTIONAL DATA ONLY]
+Candidate Demo Five
+Email: demo.candidate.e@example.com
+
+Summary
+Frontend Web Developer with 4 years of experience creating accessible React, TypeScript, and Next.js web applications.
+
+Technical Skills
+JavaScript, TypeScript, React, Next.js, Node.js, HTML/CSS, GraphQL, Git, Agile, Communication, Collaboration
+
+Experience
+Frontend Developer | Sample Digital Studio | 2022 - Present
+- Developed responsive UI components in React, TypeScript, and Next.js backed by GraphQL APIs.
+- Improved page accessibility and Core Web Vitals across marketing and customer portals.
+
+Web Developer | Demo Media Co | 2020 - 2022
+- Implemented HTML/CSS layouts and Node.js build scripts within an Agile Scrum team.
+
+Education
+B.A. in Interactive Design | Example Arts College | 2020

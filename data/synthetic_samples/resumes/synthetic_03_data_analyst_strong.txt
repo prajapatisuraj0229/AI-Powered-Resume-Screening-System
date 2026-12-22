@@ -1,0 +1,29 @@
+[SYNTHETIC DEMO RESUME - FICTIONAL DATA ONLY]
+Candidate Demo Three
+Email: demo.candidate.c@example.com
+Location: Testville, Example Region
+
+Summary
+Analytical Data Analyst with 3 years of experience turning product and operations data into SQL models, automated ETL pipelines, and clear visual dashboards.
+
+Technical Skills
+SQL, Python, Pandas, NumPy, PostgreSQL, Snowflake, BigQuery, dbt, Apache Airflow, ETL, Data Visualization, Statistics, Scikit-Learn, Git, Communication, Problem Solving
+
+Experience
+Data Analyst | Sample Retail Analytics | 2023 - Present
+- Built automated dbt and SQL transformations in Snowflake and PostgreSQL serving executive Tableau and Power BI dashboards.
+- Designed and evaluated A/B testing experiments using Python, Pandas, NumPy, and statistical hypothesis testing.
+- Orchestrated daily ETL data pipelines using Apache Airflow with data quality checks.
+
+Junior BI Analyst | Demo Insights Group | 2022 - 2023
+- Created interactive Plotly and Matplotlib reports tracking cohort retention and revenue metrics.
+- Partnered with cross-functional stakeholders to define KPIs and validate reporting accuracy.
+
+Projects
+- Customer Churn Exploration: Built exploratory Scikit-Learn logistic regression baseline and Plotly dashboard on synthetic telecom data.
+
+Education
+B.Sc. in Statistics and Data Science | Example State University | 2022
+
+Certifications
+Google Data Analytics Professional Certificate (Synthetic Demo Entry)

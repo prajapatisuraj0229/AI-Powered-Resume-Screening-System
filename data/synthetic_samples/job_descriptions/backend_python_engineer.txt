@@ -1,0 +1,20 @@
+Job Title: Backend Python Engineer
+
+Summary
+We seek a Backend Python Engineer to build scalable, secure APIs and data-processing microservices.
+
+Required Skills & Qualifications
+- Proficiency in Python, FastAPI, Pydantic, and REST API design.
+- Strong relational database skills with PostgreSQL and SQL.
+- Experience with Docker, Redis, Git, and automated testing (pytest).
+- Familiarity with OAuth2 / JWT authentication and OWASP security best practices.
+- 3+ years of backend engineering experience.
+
+Preferred Skills
+- Experience with Kubernetes, AWS, and CI/CD (GitHub Actions).
+- Exposure to Apache Kafka or microservices architecture.
+
+Responsibilities
+- Architect and maintain high-reliability FastAPI services.
+- Optimize PostgreSQL schemas, queries, and caching layers with Redis.
+- Implement structured logging, validation, and secure file-handling workflows.

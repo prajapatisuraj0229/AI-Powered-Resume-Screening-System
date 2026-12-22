@@ -1,0 +1,21 @@
+[SYNTHETIC DEMO RESUME - FICTIONAL DATA ONLY]
+Candidate Demo Four
+Email: demo.candidate.d@example.com
+
+Summary
+Early-career Python developer with 1.5 years of experience in Machine Learning, Scikit-Learn, Pandas, and Streamlit prototypes seeking to grow in NLP engineering.
+
+Technical Skills
+Python, SQL, Pandas, NumPy, Scikit-Learn, Machine Learning, Natural Language Processing, TF-IDF, Streamlit, Flask, Git, Linux, Problem Solving, Collaboration
+
+Experience
+Junior Python Developer | Example Startup Inc | 2024 - Present
+- Built data cleaning scripts with Pandas and NumPy and trained Scikit-Learn text classification models using TF-IDF.
+- Created internal Streamlit prototypes for reviewing model predictions and collecting stakeholder feedback.
+- Maintained Flask endpoints and versioned code using Git on Linux.
+
+Projects
+- Resume Keyword Matcher: Prototype comparing resume text against job descriptions using cosine similarity and NLTK.
+
+Education
+B.Sc. in Computer Engineering | Fictional Technical College | 2024

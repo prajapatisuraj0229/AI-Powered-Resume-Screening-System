@@ -1,0 +1,31 @@
+[SYNTHETIC DEMO RESUME - FICTIONAL DATA ONLY]
+Candidate Demo One
+Email: demo.candidate.a@example.com
+Location: Demo City, Example State
+
+Summary
+Senior Generative AI and NLP Engineer with 5+ years of experience designing semantic search, RAG systems, and FastAPI microservices using Python, PyTorch, and Sentence Transformers.
+
+Technical Skills
+Python, SQL, PyTorch, Hugging Face, Sentence Transformers, Natural Language Processing, Generative AI, RAG, LangChain, LangGraph, FAISS, ChromaDB, TF-IDF, Scikit-Learn, FastAPI, Pydantic, REST API, Docker, Kubernetes, AWS, Git, CI/CD, Automated Testing, Streamlit, MLflow, Data Privacy, Prompt Injection Defense
+
+Experience
+Senior ML Engineer | Fictional AI Labs | 2022 - Present
+- Designed an end-to-end RAG document assistant using LangGraph, LangChain, FAISS, and all-MiniLM-L6-v2 Sentence Transformers, improving top-3 retrieval recall from 0.68 to 0.89 on internal benchmarks.
+- Deployed low-latency FastAPI inference APIs with Pydantic structured outputs and Docker containers on AWS.
+- Implemented prompt injection guardrails and automated PII redaction pipelines prior to LLM processing.
+- Built pytest integration test suites and GitHub Actions CI/CD workflows.
+
+NLP Engineer | Example Tech Corp | 2020 - 2022
+- Developed TF-IDF and PyTorch transformer baselines for multi-label document classification using Hugging Face and SQL data stores.
+- Tracked experiments with MLflow and delivered interactive Streamlit evaluation dashboards for human review.
+
+Projects
+- Semantic Policy Retriever: Hybrid TF-IDF + FAISS vector search pipeline with evidence citations and zero external API dependency.
+- Document Sanitizer Library: Open-source Python utility for PDF/DOCX extraction and prompt-injection pattern detection.
+
+Education
+M.Sc. in Computer Science | Example University | 2020
+
+Certifications
+AWS Certified Machine Learning - Specialty (Synthetic Demo Entry)
